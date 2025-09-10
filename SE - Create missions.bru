@@ -1,0 +1,41 @@
+meta {
+  name: SE - Create missions
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://{{host}}/settlementEngine
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer 2V6H4BIS5SBIOG6G6OZMSURROMYEFGKU
+  Content-Type: application/json
+}
+
+body:json {
+  { "agreements" : 
+      [
+      	{
+  			"instrument": "IBM",
+  			"internalParty": "INT-1",
+  			"externalParty": "EXT-1",
+  			"buySell": "B",
+  			"qty": 100
+  		},
+      	{
+  			"instrument": "IBM",
+  			"internalParty": "INT-1",
+  			"externalParty": "EXT-1",
+  			"buySell": "B",
+  			"qty": 100
+  		}
+  	]
+  }
+}
+
+settings {
+  encodeUrl: true
+}

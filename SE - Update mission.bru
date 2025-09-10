@@ -1,0 +1,31 @@
+meta {
+  name: SE - Update mission
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://{{host}}/settlementEngine/mission/1
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+  		"id": 4,
+  		"instrument": "estst",
+  		"internalParty": "sfddsftest",
+  		"externalParty": "tesdfsdfst",
+  		"buySell": "B",
+  		"qty": 1,
+  		"version": 0
+  }
+}
+
+settings {
+  encodeUrl: true
+}

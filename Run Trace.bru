@@ -1,0 +1,15 @@
+meta {
+  name: Run Trace
+  type: http
+  seq: 7
+}
+
+get {
+  url: http://{{host}}/trace
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Finnhub - Get quote
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://{{host}}/finnhub/quote?symbol=IBM
+  body: none
+  auth: inherit
+}
+
+params:query {
+  symbol: IBM
+}
+
+settings {
+  encodeUrl: true
+}
